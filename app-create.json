@@ -1,0 +1,11 @@
+{
+  "name": "lakebase-memory-demo",
+  "description": "Lakebase Postgres persistent agent memory demo",
+  "resources": [
+    {"name": "postgres", "postgres": {
+      "branch": "projects/lakebase-agent-memory-demo/branches/production",
+      "database": "projects/lakebase-agent-memory-demo/branches/production/databases/databricks-postgres",
+      "permission": "CAN_CONNECT_AND_CREATE"}},
+    {"name": "llm", "serving_endpoint": {"name": "databricks-meta-llama-3-3-70b-instruct", "permission": "CAN_QUERY"}}
+  ]
+}
